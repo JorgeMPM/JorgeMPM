@@ -48,6 +48,18 @@ Mi experiencia en banca me aporta algo que valoran los equipos técnicos: **enti
 
 ## 🚀 Proyectos destacados
 
+### 📚 [Library Management API](https://github.com/JorgeMPM/library-management-api) · *proyecto final*
+API REST para gestionar los libros, autores, categorías y préstamos de una biblioteca.
+- **Problema y solución:** una biblioteca necesita saber qué ejemplares hay disponibles y quién tiene cada uno. La API gestiona el catálogo y los préstamos: al prestar un libro se descuenta su stock y al devolverlo se repone, siempre de forma atómica, y los préstamos vencidos se detectan al consultarlos.
+- **Implementación técnica:** arquitectura por capas con DTOs (`record`) y mappers. Spring Data JPA con una consulta JPQL de filtros opcionales, paginación y ordenación. Validaciones personalizadas, manejo global de errores con una respuesta común y seguridad stateless con JWT y dos roles. 12 tests con JUnit 5, Mockito y MockMvc, e imagen Docker multi-stage.
+- **Stack:** Java 21 · Spring Boot 4 · Spring Data JPA · Spring Security · JWT · MySQL 8 · Swagger · JUnit 5 · Mockito · Docker
+
+### ✅ [Task Manager API](https://github.com/JorgeMPM/task-manager-api) · *proyecto incremental*
+API REST de gestión de tareas con categorías y etiquetas.
+- **Problema y solución:** organizar tareas por estado, prioridad, categoría y etiquetas, y poder consultarlas con filtros. Se construyó en 12 entregas, cada una sobre la anterior: de un controller básico a una API con persistencia, validación, seguridad, tests y Docker.
+- **Implementación técnica:** relaciones `@ManyToOne` y `@ManyToMany`, consultas paginadas por categoría, etiqueta, estado y prioridad, y una validación propia: las tareas de prioridad alta exigen fecha límite. 35 tests (unitarios, `@WebMvcTest`, `@DataJpaTest` e integración) con cobertura medida con JaCoCo.
+- **Stack:** Java 17 · Spring Boot 4 · Spring Data JPA · Spring Security · JWT · MySQL 8 · H2 · Swagger · JUnit 5 · Mockito · JaCoCo · Docker
+
 ### 🏨 [Aplicación de Gestión Hotelera](https://github.com/JorgeMPM/ProyectoHotelAppEquipo) · *proyecto en equipo*
 Aplicación web para la gestión integral de un hotel: habitaciones, huéspedes, reservas e incidencias.
 - **Problema y solución:** la operativa diaria de un hotel requiere que cada perfil acceda solo a lo que le corresponde. La aplicación centraliza la gestión en un único sistema con autenticación y control de acceso por rol (recepcionista y supervisor).
@@ -59,20 +71,6 @@ Aplicación web para consultar los eventos musicales de una emisora de radio.
 - **Problema y solución:** el equipo de la emisora necesita localizar eventos de forma rápida y con acceso restringido. La aplicación ofrece inicio y cierre de sesión, listado de eventos y búsqueda por criterio.
 - **Implementación técnica:** patrón MVC con Front Controller: un único servlet recibe todas las peticiones y las delega en controladores que implementan una interfaz común. Acceso a datos con JDBC mediante un pool de conexiones (`DataSource`) y consultas parametrizadas con `PreparedStatement`. Gestión centralizada de errores con una excepción propia.
 - **Stack:** Java 11 · Java EE (Servlets · JSP · JSTL) · JDBC · MySQL 8 · Apache Tomcat · Git
-
-### 👤 [Sistema de Registro e Inicio de Sesión](https://github.com/JorgeMPM/NuevoRegistro_Java_Spring)
-Aplicación web de registro e inicio de sesión de usuarios con Spring MVC.
-- **Problema y solución:** capturar y validar los datos de un usuario a través de formularios web. La aplicación implementa el flujo completo de registro, confirmación de datos e inicio de sesión.
-- **Implementación técnica:** controlador con `@GetMapping` y `@PostMapping`, enlace automático de los datos del formulario con el objeto `Usuario` mediante `@ModelAttribute`, y resolución de vistas JSP configurada en XML.
-- **Stack:** Java 11 · Spring MVC · JSP · JSTL · Bootstrap · Apache Tomcat · Git
-
-### 🎮 [Tres en Raya en Python](https://github.com/JorgeMPM/TicTacToe-TresEnRaya-_Python)
-Juego de tres en raya por consola contra la máquina. Proyecto final del curso de certificación PCEP.
-- **Problema y solución:** aplicar los fundamentos de Python a un caso completo. El juego gestiona el tablero, los turnos, la validación de movimientos y la detección de victoria o empate.
-- **Implementación técnica:** diseño modular basado en funciones. La máquina abre siempre en el centro y después elige casilla al azar entre las libres.
-- **Stack:** Python 3 · módulo estándar `random`
-
-> 🔜 Próximamente: proyectos con **Spring Boot**, APIs REST y Docker del programa Java Backend con IA Generativa.
 
 <p align="center"><img src="assets/separador.svg" width="100%" height="6" alt=""></p>
 
