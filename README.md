@@ -78,6 +78,9 @@ Aplicación web para consultar los eventos musicales de una emisora de radio.
 
 | Certificación | Emisor | Fecha |
 |---|---|---|
+| IT Specialist – Java | Certiport (Pearson VUE) | Dic. 2026 |
+| IT Specialist – Software Development | Certiport (Pearson VUE) | Dic. 2026 |
+| IT Specialist – Databases | Certiport (Pearson VUE) | Dic. 2026 |
 | Oracle Cloud Infrastructure 2025 Certified Foundations Associate | Oracle University | Abr. 2026 |
 | Critical Career Skills – Generative AI Foundations | Certiport (Pearson VUE) | Feb. 2026 |
 | PCEP-30-02 – Certified Entry-Level Python Programmer | Python Institute | Jun. 2025 |
