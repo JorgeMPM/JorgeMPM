@@ -60,6 +60,12 @@ API REST de gestión de tareas con categorías y etiquetas.
 - **Implementación técnica:** relaciones `@ManyToOne` y `@ManyToMany`, consultas paginadas por categoría, etiqueta, estado y prioridad, y una validación propia: las tareas de prioridad alta exigen fecha límite. 35 tests (unitarios, `@WebMvcTest`, `@DataJpaTest` e integración) con cobertura medida con JaCoCo.
 - **Stack:** Java 17 · Spring Boot 4 · Spring Data JPA · Spring Security · JWT · MySQL 8 · H2 · Swagger · JUnit 5 · Mockito · JaCoCo · Docker
 
+### 🏦 [Análisis del riesgo de impago](https://github.com/JorgeMPM/analisis-banco-berka) · *análisis de datos*
+Análisis con SQL de los datos reales y anónimos de un banco checo: 8 tablas y más de un millón de filas.
+- **Problema y solución:** un banco necesita saber qué préstamos tienen más riesgo antes de concederlos. Respondo a 7 preguntas de negocio y termino con recomendaciones. Entre los hallazgos: con cuota alta falla 1 de cada 5 préstamos, y los 27 clientes que habían estado en números rojos antes del préstamo acabaron con impago.
+- **Implementación técnica:** comprobación previa de la calidad de los datos, tabla de códigos propia con restricciones `CHECK`, consultas con `JOIN` de hasta 4 tablas, CTE, agregación condicional y `ROLLUP`, y un procedimiento almacenado que devuelve la ficha de una cuenta.
+- **Stack:** SQL · MySQL 8 · Visual Studio Code · Git
+
 ### 🏨 [Aplicación de Gestión Hotelera](https://github.com/JorgeMPM/ProyectoHotelAppEquipo) · *proyecto en equipo*
 Aplicación web para la gestión integral de un hotel: habitaciones, huéspedes, reservas e incidencias.
 - **Problema y solución:** la operativa diaria de un hotel requiere que cada perfil acceda solo a lo que le corresponde. La aplicación centraliza la gestión en un único sistema con autenticación y control de acceso por rol (recepcionista y supervisor).
